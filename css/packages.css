@@ -1,0 +1,340 @@
+/* PAGE WIDTH CONTROL */
+
+.package-hero,
+.packages-page,
+.benefits,
+.contact {
+
+
+    margin: auto;
+
+}
+
+
+/* HERO HEADING */
+
+.package-hero {
+    padding: 120px 10% 40px 10%;
+
+}
+
+.package-hero h1 {
+
+    font-size: 36px;
+    margin-bottom: 10px;
+
+}
+
+.package-hero p {
+
+    color: #666;
+    font-size: 16px;
+
+}
+
+
+
+/* PACKAGE GRID */
+
+.packages-page {
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    padding: 40px 10% 80px 10%;
+
+}
+
+
+
+/* CARD DESIGN */
+
+.package-card {
+
+    background: white;
+    padding: 35px 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    height: 100%;
+
+}
+
+
+
+.package-card:hover {
+
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+
+}
+
+
+
+/* CARD TEXT */
+
+.package-card h2 {
+
+    font-size: 22px;
+    line-height: 1.4;
+
+}
+
+
+
+.package-card h3 {
+
+    color: #ff6600;
+
+    font-size: 22px;
+
+}
+
+
+
+.package-card ul {
+
+    flex-grow: 1;
+
+    margin: 15px 0 25px 0;
+
+    padding-left: 18px;
+
+    line-height: 1.8;
+
+    color: #555;
+
+}
+
+
+
+/* BUTTON ALIGNMENT */
+
+.package-card .btn {
+
+    margin-top: auto;
+
+    align-self: flex-start;
+
+}
+
+
+
+/* MOST POPULAR CARD */
+
+.popular {
+
+    border: 1px solid rgba(255, 102, 0, 0.25);
+
+}
+
+
+
+/* MODERN BADGE */
+
+.popular-badge {
+
+    position: absolute;
+
+    top: -13px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background: linear-gradient(135deg, #ff7a18, #ff3c00);
+
+    color: white;
+
+    padding: 7px 18px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    border-radius: 30px;
+
+    letter-spacing: 0.5px;
+
+    white-space: nowrap;
+
+    box-shadow: 0 8px 20px rgba(255, 102, 0, 0.35);
+
+}
+
+
+
+/* WHY BOOK SECTION */
+
+.benefits {
+
+    padding: 60px 10%;
+
+}
+
+
+
+.benefits h2 {
+
+    margin-bottom: 30px;
+
+}
+
+
+
+.benefit-box {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 20px;
+
+}
+
+
+
+.benefit-box div {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+
+    transition: 0.3s;
+
+}
+
+
+
+.benefit-box div:hover {
+
+    transform: translateY(-5px);
+
+}
+
+
+
+/* CONTACT CTA */
+
+/* CTA SECTION */
+
+.contact-cta {
+
+    padding: 100px 10%;
+
+    display: flex;
+    justify-content: center;
+
+}
+
+
+
+.cta-box {
+
+    background: linear-gradient(135deg, #fff7f2, #ffffff);
+
+    padding: 60px 40px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    max-width: 750px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+
+    border: 1px solid rgba(255, 102, 0, 0.15);
+
+}
+
+
+
+.cta-box h2 {
+
+    font-size: 32px;
+
+    margin-bottom: 15px;
+
+    color: #222;
+
+}
+
+
+
+.cta-box p {
+
+    color: #666;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+
+}
+
+
+
+/* BUTTON STYLE */
+
+.cta-btn {
+
+    background: linear-gradient(135deg, #ff7a18, #ff3c00);
+    padding: 14px 36px;
+    border-radius: 30px;
+    font-weight: 600;
+
+    letter-spacing: 0.3px;
+
+    box-shadow: 0 10px 25px rgba(255, 102, 0, 0.3);
+
+}
+
+
+
+.cta-btn:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 15px 35px rgba(255, 102, 0, 0.35);
+
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px) {
+
+    .package-hero h1 {
+
+        font-size: 28px;
+
+    }
+
+    .packages-page {
+
+        padding: 30px 5% 60px 5%;
+
+    }
+
+    .benefits {
+
+        padding: 40px 5%;
+
+    }
+
+    .contact {
+
+        padding: 40px 5% 80px 5%;
+
+    }
+
+}

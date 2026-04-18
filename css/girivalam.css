@@ -1,0 +1,226 @@
+/* HERO */
+
+.girivalam-hero {
+
+    padding: 120px 10% 40px 10%;
+
+    max-width: 1200px;
+    margin: auto;
+
+}
+
+
+
+.girivalam-hero h1 {
+
+    font-size: 36px;
+
+    margin-bottom: 10px;
+
+}
+
+
+
+.girivalam-hero p {
+
+    color: #666;
+
+    max-width: 600px;
+
+}
+
+
+
+/* INTRO */
+
+.girivalam-intro {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 40px;
+
+    padding: 40px 10%;
+
+    max-width: 1200px;
+    margin: auto;
+
+}
+
+
+
+.girivalam-intro p {
+
+    color: #555;
+
+    line-height: 1.7;
+
+}
+
+
+
+.girivalam-intro ul {
+
+    margin-top: 10px;
+
+    line-height: 1.8;
+
+}
+
+
+
+/* LINGAMS */
+
+.lingams {
+
+    padding: 60px 10%;
+
+    max-width: 1200px;
+    margin: auto;
+
+}
+
+
+
+.lingams h2 {
+
+    margin-bottom: 30px;
+
+}
+
+
+
+.lingam-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 20px;
+
+}
+
+
+
+.lingam-card {
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+
+    transition: 0.3s;
+
+}
+
+
+
+.lingam-card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+
+
+/* TIPS */
+
+.tips {
+
+    padding: 60px 10%;
+
+    max-width: 1200px;
+    margin: auto;
+
+}
+
+
+
+.tips ul {
+
+    line-height: 1.9;
+
+    color: #555;
+
+}
+
+
+
+/* CTA */
+
+.girivalam-cta {
+
+    text-align: center;
+
+    padding: 80px 10%;
+
+    background: #fff3e6;
+
+}
+
+
+
+.girivalam-cta h2 {
+
+    margin-bottom: 10px;
+
+}
+
+
+
+.girivalam-cta p {
+
+    color: #666;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+/* BUTTON */
+
+.btn {
+
+    background: #ff6600;
+
+    padding: 12px 28px;
+
+    border: none;
+
+    color: white;
+
+    border-radius: 25px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    text-decoration: none;
+
+    display: inline-block;
+
+}
+
+
+
+.btn:hover {
+    background: #e65c00;
+}
+
+
+
+
+@media(max-width:900px) {
+
+    .girivalam-intro {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
